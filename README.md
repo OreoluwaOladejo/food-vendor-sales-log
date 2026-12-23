@@ -1,5 +1,5 @@
 # Food Vendor Sales Log
-
+## Full commit history: https://github.com/OreoluwaOladejo/food-vendor-sales-log
 ## Problem and Solution
 Small food vendors often track sales on paper or in spreadsheets. This project provides a simple command-line tool to manage a menu, record sales against stock, view daily summaries, and export reports — all backed by SQLite.
 
